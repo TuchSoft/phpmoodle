@@ -1,5 +1,5 @@
 # Moodle Quick Test Environment
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](#)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![Copyright: Tuchsoft](https://img.shields.io/badge/%C2%A9-Tuchsoft-7519e2.svg)](https://tuchsoft.com)
 
 
@@ -156,3 +156,9 @@ Contributions, issues and feature requests are welcome!
 
 Feel free to check the [issues page](https://github.com/tuchsoft/phpmoodle/issues). 
 
+
+## License
+
+Apache License 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+
+Copyright 2025 TuchSoft OÜ.
